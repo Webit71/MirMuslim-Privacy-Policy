@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MirMuslim</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #1B6B3A;
+      --green-light: #E8F5EE;
+      --green-mid: #2A8550;
+      --gold: #C9922A;
+      --text: #111B15;
+      --text-muted: #6B7280;
+      --border: #E5E7EB;
+      --bg: #F5F7F5;
+      --white: #FFFFFF;
+      --radius: 14px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%);
+      padding: 60px 24px 48px;
+      text-align: center;
+      color: #fff;
+    }
+    .header-logo {
+      width: 72px;
+      height: 72px;
+      background: rgba(255,255,255,0.15);
+      border: 2.5px solid rgba(255,255,255,0.4);
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 18px;
+      font-size: 36px;
+    }
+    .header h1 {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+    .header .app-name {
+      font-size: 13px;
+      opacity: 0.75;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .header .updated {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 5px 16px;
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    /* ── Intro card ── */
+    .intro-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 24px;
+      margin-bottom: 32px;
+      border-left: 4px solid var(--green);
+    }
+    .intro-card p {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .intro-card strong { color: var(--green); }
+
+    /* ── Section ── */
+    .section {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .icon-green { background: var(--green-light); }
+    .icon-gold  { background: #FDF3E1; }
+    .icon-blue  { background: #EEF2FF; }
+    .icon-red   { background: #FFE5E5; }
+    .icon-purple{ background: #F3F0FF; }
+    .icon-teal  { background: #E0F7F4; }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .section-num {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 1px;
+    }
+    .section-body {
+      padding: 20px 24px;
+    }
+    .section-body p {
+      color: #374151;
+      margin-bottom: 12px;
+      font-size: 14.5px;
+    }
+    .section-body p:last-child { margin-bottom: 0; }
+
+    /* ── List ── */
+    .pp-list {
+      list-style: none;
+      margin: 10px 0;
+    }
+    .pp-list li {
+      display: flex;
+      gap: 10px;
+      padding: 8px 0;
+      font-size: 14px;
+      color: #374151;
+      border-bottom: 1px solid #F3F4F6;
+    }
+    .pp-list li:last-child { border-bottom: none; }
+    .pp-list li::before {
+      content: "✓";
+      color: var(--green);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .pp-list.cross li::before {
+      content: "✕";
+      color: #EF4444;
+    }
+    .pp-list.dot li::before {
+      content: "•";
+      color: var(--gold);
+    }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: var(--green-light);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 13.5px;
+      color: #1A6035;
+      border-left: 3px solid var(--green);
+    }
+    .highlight strong { font-weight: 700; }
+
+    .warning {
+      background: #FDF3E1;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 13.5px;
+      color: #7C4D00;
+      border-left: 3px solid var(--gold);
+    }
+
+    /* ── Table ── */
+    .pp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin: 12px 0;
+    }
+    .pp-table th {
+      background: var(--green-light);
+      color: var(--green);
+      font-weight: 700;
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 2px solid #C6E8D4;
+    }
+    .pp-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #F3F4F6;
+      color: #374151;
+      vertical-align: top;
+    }
+    .pp-table tr:last-child td { border-bottom: none; }
+    .pp-table tr:nth-child(even) td { background: #FAFAFA; }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      color: #fff;
+      text-align: center;
+      margin-top: 32px;
+    }
+    .contact-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
+    .contact-card p  { font-size: 13.5px; opacity: 0.85; margin-bottom: 18px; }
+    .contact-card a {
+      display: inline-block;
+      background: #fff;
+      color: var(--green);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 26px;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+    .contact-card a:hover { opacity: 0.9; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    footer .brand { color: var(--green); font-weight: 700; }
+
+    /* ── TOC ── */
+    .toc {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 28px;
+    }
+    .toc h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 14px; font-weight: 700; }
+    .toc ol { padding-left: 18px; }
+    .toc li { margin-bottom: 6px; }
+    .toc a { color: var(--green); text-decoration: none; font-size: 13.5px; font-weight: 500; }
+    .toc a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .header { padding: 44px 20px 36px; }
+      .header h1 { font-size: 22px; }
+      .section-body, .section-header { padding: 16px 18px; }
+      .container { padding: 24px 14px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Header ── -->
+<div class="header">
+  <div class="header-logo">☪️</div>
+  <div class="app-name">MirMuslim App</div>
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: June 25, 2026</div>
+</div>
+
+<!-- ── Container ── -->
+<div class="container">
+
+  <!-- Intro -->
+  <div class="intro-card">
+    <p>
+      Welcome to <strong>MirMuslim</strong> — your digital Islamic companion. This Privacy Policy explains how we collect,
+      use, and protect your personal information when you use the MirMuslim mobile application ("App").
+      By using our App, you agree to the practices described in this policy.
+      <br><br>
+      We are committed to protecting your privacy and handling your data with full transparency.
+      If you have any questions, please contact us at <strong>support@mirmuslim.app</strong>.
+    </p>
+  </div>
+
+  <!-- Table of Contents -->
+  <div class="toc">
+    <h3>Table of Contents</h3>
+    <ol>
+      <li><a href="#s1">Information We Collect</a></li>
+      <li><a href="#s2">How We Use Your Information</a></li>
+      <li><a href="#s3">Information We Do NOT Collect</a></li>
+      <li><a href="#s4">Location Data</a></li>
+      <li><a href="#s5">Third-Party Services</a></li>
+      <li><a href="#s6">Data Storage & Security</a></li>
+      <li><a href="#s7">Children's Privacy</a></li>
+      <li><a href="#s8">Your Rights & Choices</a></li>
+      <li><a href="#s9">Data Retention</a></li>
+      <li><a href="#s10">Changes to This Policy</a></li>
+      <li><a href="#s11">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <!-- Section 1 -->
+  <div class="section" id="s1">
+    <div class="section-header">
+      <div class="section-icon icon-green">📋</div>
+      <div>
+        <div class="section-title">1. Information We Collect</div>
+        <div class="section-num">What data the App may access</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>MirMuslim collects only the minimum information necessary to provide Islamic features such as prayer times, Qibla direction, and personalization. Below is a breakdown of what we collect and why:</p>
+
+      <table class="pp-table">
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Purpose</th>
+            <th>Storage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Display Name</strong></td>
+            <td>Personalize your profile and greetings within the App</td>
+            <td>Local device only</td>
+          </tr>
+          <tr>
+            <td><strong>Email Address</strong> (optional)</td>
+            <td>Account identification if you choose to register</td>
+            <td>Local device only</td>
+          </tr>
+          <tr>
+            <td><strong>Location (GPS)</strong></td>
+            <td>Calculate accurate prayer times and Qibla direction</td>
+            <td>Not stored on servers</td>
+          </tr>
+          <tr>
+            <td><strong>City / Country</strong></td>
+            <td>Display location and fetch prayer timetable</td>
+            <td>Local device only</td>
+          </tr>
+          <tr>
+            <td><strong>App Preferences</strong></td>
+            <td>Language, theme, notification settings</td>
+            <td>Local device only</td>
+          </tr>
+          <tr>
+            <td><strong>Prayer & Dhikr Streaks</strong></td>
+            <td>Track your spiritual progress locally</td>
+            <td>Local device only</td>
+          </tr>
+          <tr>
+            <td><strong>Quran Bookmarks</strong></td>
+            <td>Remember your reading position and saved verses</td>
+            <td>Local device only</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="highlight">
+        <strong>Important:</strong> The majority of your data is stored <strong>only on your device</strong> using local storage (SharedPreferences). We do not upload your personal data to external servers unless explicitly stated.
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="section" id="s2">
+    <div class="section-header">
+      <div class="section-icon icon-blue">⚙️</div>
+      <div>
+        <div class="section-title">2. How We Use Your Information</div>
+        <div class="section-num">Purposes for data processing</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>We use the information collected solely to provide and improve the App's features. Specifically:</p>
+      <ul class="pp-list">
+        <li>Calculate accurate Islamic prayer times (Fajr, Dhuhr, Asr, Maghrib, Isha) based on your location</li>
+        <li>Determine Qibla direction toward the Kaaba in Makkah</li>
+        <li>Find nearby mosques using Google Maps integration</li>
+        <li>Personalize your in-app experience with your name and language preference</li>
+        <li>Display relevant Islamic calendar dates (Hijri calendar)</li>
+        <li>Send local push notifications for prayer time reminders (requires your permission)</li>
+        <li>Track your personal Dhikr counts and prayer streaks locally</li>
+        <li>Remember your Quran reading progress and bookmarks</li>
+      </ul>
+      <div class="highlight">
+        We <strong>never</strong> use your data for advertising, profiling, or selling to third parties.
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="section" id="s3">
+    <div class="section-header">
+      <div class="section-icon icon-red">🚫</div>
+      <div>
+        <div class="section-title">3. Information We Do NOT Collect</div>
+        <div class="section-num">What we explicitly avoid</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>We want to be transparent about what we do <strong>not</strong> collect:</p>
+      <ul class="pp-list cross">
+        <li>We do not collect your phone number</li>
+        <li>We do not track your browsing history or behavior outside the App</li>
+        <li>We do not collect financial information or payment card details</li>
+        <li>We do not sell, rent, or trade your personal data to third parties</li>
+        <li>We do not use behavioral advertising or tracking pixels</li>
+        <li>We do not collect biometric data (fingerprints, face ID)</li>
+        <li>We do not access your contacts, messages, camera, or microphone</li>
+        <li>We do not run background analytics without your knowledge</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="section" id="s4">
+    <div class="section-header">
+      <div class="section-icon icon-teal">📍</div>
+      <div>
+        <div class="section-title">4. Location Data</div>
+        <div class="section-num">How we handle GPS and location permissions</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>MirMuslim requires location access to provide core Islamic features. Here is how we handle it:</p>
+
+      <ul class="pp-list">
+        <li><strong>Prayer Times:</strong> We use your GPS coordinates to fetch accurate salah times from the Aladhan API (aladhan.com). Only your latitude and longitude are sent — no personal identifiers.</li>
+        <li><strong>Qibla Direction:</strong> Your device compass and GPS calculate the Qibla angle entirely on-device. No data is transmitted.</li>
+        <li><strong>Mosque Finder:</strong> Your approximate location is shared with Google Maps to show nearby mosques. This is governed by Google's Privacy Policy.</li>
+        <li><strong>Location is never stored on our servers.</strong> Your coordinates are used in real-time only and discarded after use.</li>
+      </ul>
+
+      <div class="warning">
+        <strong>⚠️ Permission Note:</strong> You can deny location permission at any time through your device settings. Prayer times will fall back to manual city selection. Qibla and Mosque Finder features require location to function.
+      </div>
+
+      <p>We request <strong>Foreground Location</strong> permission only. We do not request background location access.</p>
+    </div>
+  </div>
+
+  <!-- Section 5 -->
+  <div class="section" id="s5">
+    <div class="section-header">
+      <div class="section-icon icon-purple">🔗</div>
+      <div>
+        <div class="section-title">5. Third-Party Services</div>
+        <div class="section-num">External APIs and SDKs used in the App</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>MirMuslim integrates the following third-party services. Each has its own privacy policy:</p>
+
+      <table class="pp-table">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Purpose</th>
+            <th>Data Shared</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Aladhan API</strong><br><small>aladhan.com</small></td>
+            <td>Prayer time calculation</td>
+            <td>Latitude, longitude, timezone</td>
+          </tr>
+          <tr>
+            <td><strong>Google Maps SDK</strong><br><small>maps.googleapis.com</small></td>
+            <td>Mosque finder map</td>
+            <td>Approximate location</td>
+          </tr>
+          <tr>
+            <td><strong>Firebase</strong><br><small>firebase.google.com</small></td>
+            <td>App analytics &amp; crash reporting (if enabled)</td>
+            <td>Anonymous usage data, crash logs</td>
+          </tr>
+          <tr>
+            <td><strong>mp3quran.net</strong><br><small>server8.mp3quran.net</small></td>
+            <td>Quran audio streaming</td>
+            <td>IP address (standard HTTP request)</td>
+          </tr>
+          <tr>
+            <td><strong>Alquran.cloud API</strong><br><small>api.alquran.cloud</small></td>
+            <td>Quran text and translations</td>
+            <td>No personal data</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>We encourage you to review the privacy policies of these third-party services for full details on their data practices.</p>
+    </div>
+  </div>
+
+  <!-- Section 6 -->
+  <div class="section" id="s6">
+    <div class="section-header">
+      <div class="section-icon icon-green">🔒</div>
+      <div>
+        <div class="section-title">6. Data Storage & Security</div>
+        <div class="section-num">How we protect your information</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>Your data security is our priority. Here are the measures we take:</p>
+      <ul class="pp-list">
+        <li><strong>Local Storage:</strong> Most data is stored only on your device using Android's SharedPreferences — inaccessible to other apps</li>
+        <li><strong>No Passwords Stored:</strong> MirMuslim does not store passwords. The current registration is name/email based with no server-side authentication</li>
+        <li><strong>HTTPS Only:</strong> All API requests are made over secure HTTPS connections with TLS encryption</li>
+        <li><strong>No Server-Side Database:</strong> We do not maintain a server-side user database containing your personal profile data</li>
+        <li><strong>App Sandboxing:</strong> The App operates within Android's security sandbox — your data cannot be accessed by other apps</li>
+      </ul>
+
+      <div class="highlight">
+        While we implement reasonable security measures, no method of transmission over the internet is 100% secure. We encourage you to protect your device with a PIN or biometric lock.
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 7 -->
+  <div class="section" id="s7">
+    <div class="section-header">
+      <div class="section-icon icon-gold">👶</div>
+      <div>
+        <div class="section-title">7. Children's Privacy</div>
+        <div class="section-num">Protection for users under 13</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>MirMuslim is designed to be used by Muslims of all ages, including families and children. We take children's privacy very seriously.</p>
+      <ul class="pp-list">
+        <li>We do not knowingly collect personal information from children under the age of 13</li>
+        <li>We do not display third-party advertisements within the App</li>
+        <li>The App contains no inappropriate content — only Islamic educational material</li>
+        <li>Parents are encouraged to supervise their children's use of any mobile application</li>
+      </ul>
+      <p>If you believe a child under 13 has provided us with personal information, please contact us immediately at <strong>support@mirmuslim.app</strong> and we will take steps to delete such information.</p>
+    </div>
+  </div>
+
+  <!-- Section 8 -->
+  <div class="section" id="s8">
+    <div class="section-header">
+      <div class="section-icon icon-blue">⚖️</div>
+      <div>
+        <div class="section-title">8. Your Rights & Choices</div>
+        <div class="section-num">Control over your personal data</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>You have the following rights regarding your data:</p>
+      <ul class="pp-list">
+        <li><strong>Access:</strong> You can view all data stored by the App within the Profile section</li>
+        <li><strong>Edit:</strong> You can update your name and email at any time from Profile Details</li>
+        <li><strong>Delete:</strong> Uninstalling the App removes all locally stored data from your device permanently</li>
+        <li><strong>Sign Out:</strong> Signing out clears your session and resets your profile to Guest mode</li>
+        <li><strong>Notifications:</strong> You can disable prayer time notifications at any time from your device's notification settings or within the App</li>
+        <li><strong>Location:</strong> You can revoke location permission from Android Settings → Apps → MirMuslim → Permissions</li>
+        <li><strong>Language:</strong> You can switch the App language (English, Русский, বাংলা) at any time from Profile → Language</li>
+      </ul>
+
+      <div class="highlight">
+        Since we do not maintain a server-side user database, a formal "data deletion request" is fulfilled simply by uninstalling the App.
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 9 -->
+  <div class="section" id="s9">
+    <div class="section-header">
+      <div class="section-icon icon-gold">🗂️</div>
+      <div>
+        <div class="section-title">9. Data Retention</div>
+        <div class="section-num">How long we keep your information</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>MirMuslim stores data locally on your device. There is no server-side retention period because we do not store personal data on remote servers.</p>
+      <ul class="pp-list dot">
+        <li><strong>App data</strong> (prayer streaks, bookmarks, preferences) is retained on your device until you uninstall the App or clear App data from Settings</li>
+        <li><strong>Profile information</strong> (name, email) is retained locally until you sign out or uninstall the App</li>
+        <li><strong>Crash/analytics logs</strong> via Firebase are retained for up to 90 days per Firebase's default policy</li>
+        <li><strong>API request logs</strong> (standard server logs from third-party APIs) are governed by each service's own retention policy</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Section 10 -->
+  <div class="section" id="s10">
+    <div class="section-header">
+      <div class="section-icon icon-purple">📝</div>
+      <div>
+        <div class="section-title">10. Changes to This Policy</div>
+        <div class="section-num">How we notify you of updates</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for legal, regulatory, or operational reasons.</p>
+      <ul class="pp-list">
+        <li>The "Last Updated" date at the top of this page will always reflect the most recent revision</li>
+        <li>Significant changes will be communicated via an in-app notification or a notice within the App on first launch after the update</li>
+        <li>Continued use of the App after any changes constitutes your acceptance of the updated Privacy Policy</li>
+        <li>We encourage you to review this policy periodically</li>
+      </ul>
+      <div class="warning">
+        If you disagree with any changes to this Privacy Policy, you should stop using the App and uninstall it from your device.
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 11 -->
+  <div class="section" id="s11">
+    <div class="section-header">
+      <div class="section-icon icon-green">📬</div>
+      <div>
+        <div class="section-title">11. Contact Us</div>
+        <div class="section-num">Get in touch with the MirMuslim team</div>
+      </div>
+    </div>
+    <div class="section-body">
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us through any of the following channels:</p>
+      <ul class="pp-list">
+        <li><strong>Email:</strong> support@mirmuslim.app</li>
+        <li><strong>In-App:</strong> Profile → Contact Us</li>
+        <li><strong>Report Issue:</strong> Profile → Report Issue</li>
+      </ul>
+      <p>We aim to respond to all privacy-related inquiries within <strong>7 business days</strong>.</p>
+    </div>
+  </div>
+
+  <!-- Contact CTA -->
+  <div class="contact-card">
+    <h3>🤲 Questions about your privacy?</h3>
+    <p>Our team is here to help. Reach out anytime and we'll respond within 7 business days.</p>
+    <a href="mailto:support@mirmuslim.app">support@mirmuslim.app</a>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 <span class="brand">MirMuslim</span> · All rights reserved</p>
+  <p style="margin-top:6px">Made with ❤️ for Muslims worldwide · Version 1.1.0</p>
+</footer>
+
+</body>
+</html>
